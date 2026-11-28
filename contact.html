@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Acuity Bureau</title>
+<meta name="description" content="Send us your onboarding link for three free scored findings, or book a 20-minute call.">
+<meta property="og:title" content="Contact | Acuity Bureau">
+<meta property="og:description" content="Send us your onboarding link for three free scored findings, or book a 20-minute call.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Acuity Bureau home">
+      <img class="on-light" src="assets/logo.svg" alt="Acuity Bureau" width="104" height="42">
+      <img class="on-dark" src="assets/logo-reversed.svg" alt="Acuity Bureau" width="104" height="42">
+    </a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="friction-audit.html">Friction Audit</a>
+      <a href="audits.html">Public audits</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+      <a class="btn primary" href="contact.html#findings">Get three free findings</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Tell us what&rsquo;s stalling</h1>
+      <p class="lede">Send a link to the flow that worries you and we&rsquo;ll send back three scored findings, free. Or ask for a 20-minute call. Either way, a real person replies within one business day.</p>
+      <ol class="steps">
+        <li><div><h3>A reply within one business day</h3><p>Short and personal, from Emberlee.</p></div></li>
+        <li><div><h3>Your findings, or a 20-minute call</h3><p>What triggered the problem, which metric it hurts and whether the Friction Audit fits.</p></div></li>
+        <li><div><h3>A one-page summary within two days</h3><p>What we heard, what we&rsquo;d recommend and the price. No pressure attached.</p></div></li>
+        <li><div><h3>Kickoff within two weeks</h3><p>If you go ahead: a signature, a 50% deposit, and we start.</p></div></li>
+      </ol>
+      <p class="note" style="margin-top:24px">Prefer email? <a href="mailto:hello@acuitybureau.com">hello@acuitybureau.com</a></p>
+    </div>
+
+    <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+      <fieldset>
+        <legend style="font-weight:700;color:var(--head);margin-bottom:10px">What would you like?</legend>
+        <div class="choice">
+          <label><input type="radio" name="path" value="findings" checked> <span>Three free scored findings</span></label>
+          <label><input type="radio" name="path" value="call"> <span>A 20-minute call</span></label>
+        </div>
+      </fieldset>
+      <div class="row2">
+        <div><label for="cf-name">Name</label><input id="cf-name" name="name" autocomplete="name" required></div>
+        <div><label for="cf-email">Work email</label><input id="cf-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row2">
+        <div><label for="cf-company">Company</label><input id="cf-company" name="company" autocomplete="organization" required></div>
+        <div><label for="cf-role">Your role <span class="opt">(optional)</span></label><input id="cf-role" name="role" autocomplete="organization-title"></div>
+      </div>
+      <div>
+        <label for="cf-link">Link to the flow <span class="opt">(signup, trial or a public page)</span></label>
+        <input id="cf-link" name="link" type="url" inputmode="url" placeholder="https://">
+      </div>
+      <div>
+        <label for="cf-msg">What&rsquo;s going on? <span class="opt">(optional)</span></label>
+        <textarea id="cf-msg" name="message" placeholder="Trials stall after step 2, onboarding takes three weeks, the AI assistant nobody uses..."></textarea>
+      </div>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <div class="actions" style="margin-top:0">
+        <button class="btn primary" id="form-btn" type="submit">Send</button>
+        <p class="status" id="form-status" role="status" aria-live="polite"></p>
+      </div>
+      <p class="note" style="margin:0">Free findings are limited to a few a month, so we may ask to schedule yours. We only look at what&rsquo;s publicly accessible unless you give us a trial account.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <img src="assets/logo-reversed.svg" alt="Acuity Bureau" width="134" height="54">
+      <p>Complex products, made clear enough to convert.</p>
+    </div>
+    <ul>
+      <li><a href="friction-audit.html">The Friction Audit</a></li>
+      <li><a href="audits.html">Public audits</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <ul>
+      <li><a href="mailto:hello@acuitybureau.com">hello@acuitybureau.com</a></li>
+      <li>US Eastern time</li>
+      <li>Replies within one business day</li>
+    </ul>
+    <p class="fine">&copy; 2026 Acuity Bureau LLC. Every example finding on this site is illustrative unless it names a published audit.</p>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>
